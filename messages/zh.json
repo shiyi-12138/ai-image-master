@@ -1,173 +1,189 @@
 {
   "HomePage": {
-    "title": "NextDevTpl",
-    "subtitle": "生产就绪的 Next.js SaaS 模板",
-    "description": "开箱即用的全栈 SaaS 模板，快速启动你的下一个项目。"
+    "title": "图修复",
+    "subtitle": "一站式 图修复工具集",
+    "description": "老照片修复、人像增强、超分放大、黑白上色、智能抠图 — 6款专业工具，上传即用。"
   },
   "Hero": {
-    "badge": "全新：支持 AI 模型集成",
-    "title1": "终极 Next.js 启动模板",
-    "titleHighlight": "助力您的下一个项目",
-    "subtitle": "使用生产就绪的基础设施更快地构建和发布。开箱即用的认证、支付和精美 UI 组件。",
+    "badge": "✨ 6 款 图修复工具",
+    "title1": "图修复",
+    "titleHighlight": "一键搞定",
+    "subtitle": "老照片修复·人像增强·超分放大·黑白上色·智能抠图·物体消除",
     "getStarted": "开始使用",
-    "seeDemo": "查看演示",
-    "trustLine": "深受全球开发者喜爱",
+    "seeDemo": "上传图片",
+    "trustLine": "已处理超 1 亿张图片",
     "stats": {
-      "cards": "已创建项目",
-      "users": "开发者",
-      "rating": "满意度"
+      "cards": "已处理图片",
+      "users": "服务用户",
+      "rating": "处理速度"
     }
   },
   "Features": {
     "label": "核心功能",
-    "title": "开箱即用的完整功能",
-    "subtitle": "从认证到支付，从国际化到管理后台，每个模块都经过精心打磨，让你专注于业务本身。",
+    "title": "6 款专业 图修复工具",
+    "subtitle": "覆盖老照片修复、画质增强、背景处理、格式转换等全场景。",
     "items": {
       "ai": {
-        "title": "认证与安全",
-        "description": "集成 Better Auth，支持邮箱密码、Google、GitHub OAuth 登录，开箱即用的会话管理与权限控制。"
+        "title": "人像修复",
+        "description": "基于 CodeFormer 深度学习模型，一键修复老照片、模糊人像，恢复面部细节。"
       },
       "multiSource": {
-        "title": "支付与订阅",
-        "description": "集成 Creem 支付，支持订阅和一次性购买，内置 Webhook 处理和订阅生命周期管理。"
+        "title": "图片超分放大",
+        "description": "AI 无损放大 2-4 倍，保持清晰度不降低，适用于电商图片、设计素材。"
       },
       "outline": {
-        "title": "积分系统",
-        "description": "基于双重记账法的积分系统，支持 FIFO 批次过期、积分发放、消耗追踪和余额管理。"
+        "title": "黑白上色",
+        "description": "智能识别黑白照片内容，自动赋予自然色彩，让历史瞬间重现色彩。"
       },
       "export": {
-        "title": "异步处理",
-        "description": "集成 Inngest 后台任务引擎，支持异步处理、任务队列和状态轮询，突破请求超时限制。"
+        "title": "智能抠图",
+        "description": "一键去除图片背景，AI 精准识别主体，支持透明背景、白底、自定义背景色。"
       },
       "batch": {
-        "title": "国际化",
-        "description": "集成 next-intl 多语言支持，内置中英双语翻译，轻松扩展更多语言。"
+        "title": "物体消除",
+        "description": "涂抹要去除的水印、杂物、路人，AI 自动填充背景，效果自然无痕。"
       },
       "multilingual": {
         "title": "管理后台",
-        "description": "完整的管理后台，支持用户管理、工单系统、数据统计，一键掌控全局。"
+        "description": "完整的管理后台，支持用户管理、订单管理、数据统计，一键掌控全局。"
       }
     }
   },
   "HowItWorks": {
     "label": "使用流程",
-    "title": "三步启动你的 SaaS",
-    "subtitle": "从模板到上线，只需要几步简单操作。",
+    "title": "三步完成 AI 图像处理",
+    "subtitle": "无需复杂操作，上传即处理，几秒钟出结果。",
     "steps": {
       "upload": {
-        "title": "克隆 & 配置",
-        "description": "克隆模板仓库，配置环境变量（数据库、认证密钥等），运行 pnpm install 安装依赖。"
+        "title": "上传图片",
+        "description": "拖拽或点击上传需要处理的图片，支持 PNG、JPG、WebP 等常见格式。"
       },
       "generate": {
-        "title": "定制 & 开发",
-        "description": "根据你的业务需求定制功能模块，修改品牌信息、配色、定价方案，添加自定义业务逻辑。"
+        "title": "AI 自动处理",
+        "description": "AI 模型自动识别并处理，无需手动调整参数，处理速度快至 10 秒。"
       },
       "export": {
-        "title": "部署 & 上线",
-        "description": "一键部署到 Vercel 或自有服务器，连接 Neon PostgreSQL 数据库，配置域名即可上线。"
+        "title": "下载结果",
+        "description": "处理完成后一键下载高清结果图片，支持多种导出格式。"
       }
     },
     "completion": {
       "title": "就是这么简单",
-      "description": "你的 SaaS 产品已准备就绪，随时可以上线运营。"
+      "description": "无需下载软件，打开网页就能用。图片处理完成后自动删除，保护隐私。"
     }
   },
   "UseCases": {
     "label": "适用场景",
-    "title": "适合各种 SaaS 产品",
-    "subtitle": "NextDevTpl 模板适用于多种类型的 SaaS 产品和业务场景。",
+    "title": "满足各种图片处理需求",
+    "subtitle": "无论是个人老照片修复，还是电商产品图处理，都能满足你。",
     "items": {
       "students": {
-        "title": "AI 产品",
-        "subtitle": "快速构建 AI 应用",
-        "description": "利用内置的异步任务处理和积分系统，快速构建 AI 驱动的 SaaS 产品，支持长时间运行的 AI 任务。",
-        "examples": ["AI 内容生成", "AI 数据分析", "AI 辅助工具"]
+        "title": "老照片修复",
+        "subtitle": "让回忆重焕光彩",
+        "description": "修复模糊、破损的老照片，增强面部细节，恢复自然色彩。",
+        "examples": [
+          "模糊照片变清晰",
+          "破损照片修复",
+          "黑白照片上色"
+        ]
       },
       "professionals": {
-        "title": "效率工具",
-        "subtitle": "打造专业工具",
-        "description": "完善的认证、订阅和积分系统，让你专注于核心工具逻辑的开发，快速推出你的效率工具产品。",
-        "examples": ["项目管理工具", "文档协作平台", "自动化工作流"]
+        "title": "电商图片处理",
+        "subtitle": "提升商品转化",
+        "description": "一键抠图换背景、批量压缩优化，让商品图更专业。",
+        "examples": [
+          "商品图抠图",
+          "批量压缩",
+          "格式转换"
+        ]
       },
       "language": {
-        "title": "创作者平台",
-        "subtitle": "支持内容创作",
-        "description": "内置文件上传、存储管理和用户系统，适合构建创作者经济平台，支持内容发布和变现。",
-        "examples": ["在线课程平台", "知识付费社区", "数字内容市场"]
+        "title": "内容创作",
+        "subtitle": "快速出图",
+        "description": "去除水印、消除路人、图片放大，让创作者专注于内容本身。",
+        "examples": [
+          "去水印除杂物",
+          "图片无损放大",
+          "社交媒体配图"
+        ]
       },
       "knowledge": {
-        "title": "内部工具",
-        "subtitle": "企业内部系统",
-        "description": "完整的管理后台、权限控制和工单系统，适合快速搭建企业内部管理工具和运营平台。",
-        "examples": ["CRM 客户管理", "运营数据看板", "内部审批系统"]
+        "title": "企业办公",
+        "subtitle": "提高效率",
+        "description": "批量处理、API 接入，集成到企业工作流中，提升团队效率。",
+        "examples": [
+          "API 开发者接入",
+          "批量处理",
+          "团队协作"
+        ]
       }
     }
   },
   "Testimonials": {
     "label": "用户评价",
-    "title": "听听开发者们怎么说",
-    "subtitle": "来自不同领域的开发者正在使用 NextDevTpl 模板快速构建产品。",
+    "title": "听听用户们怎么说",
+    "subtitle": "来自不同领域的用户正在使用 图修复工具解决实际问题。",
     "items": [
       {
-        "content": "用这个模板两周就上线了一个 AI 写作工具，认证、支付、积分系统全都不用自己写，节省了至少一个月的开发时间。",
-        "author": "林小雨",
-        "role": "独立开发者"
+        "content": "爷爷60年前的结婚照模糊得不行，用这个工具几秒钟就修复好了，效果太惊艳了。",
+        "author": "小王",
+        "role": "普通用户"
       },
       {
-        "content": "之前自己搭 SaaS 框架花了三个月，用了这个模板后发现认证、订阅、积分这些通用模块的完成度远超预期，代码质量也很高。",
-        "author": "张明远",
-        "role": "全栈工程师"
+        "content": "做电商的有这个太方便了，抠图换背景一键搞定，不用再开PS慢慢抠了。",
+        "author": "李老板",
+        "role": "淘宝店主"
       },
       {
-        "content": "国际化方案开箱即用，中英双语直接可用，扩展其他语言也很方便。对需要做多语言市场的 SaaS 产品来说非常省心。",
-        "author": "陈思琪",
-        "role": "产品经理"
+        "content": "黑白上色功能太厉害了，把我爸妈年轻时候的黑白照变成了彩色，颜色很自然。",
+        "author": "陈同学",
+        "role": "大学生"
       },
       {
-        "content": "Inngest 异步任务的集成方案非常优雅，完美解决了 Vercel 60 秒超时的问题。我的 AI 产品不再需要担心长任务处理了。",
-        "author": "王浩然",
+        "content": "免费版就很够用了，处理速度快，效果好，界面也清爽，比那些APP好用多了。",
+        "author": "刘哥",
+        "role": "自媒体人"
+      },
+      {
+        "content": "API接入很方便，我们公司内部系统集成了图片处理功能，省了一个设计师的人力成本。",
+        "author": "赵经理",
         "role": "技术负责人"
       },
       {
-        "content": "积分系统的双重记账法实现得很专业，FIFO 批次过期逻辑也考虑到了。直接拿来用，不需要自己设计积分消费方案。",
-        "author": "李雨桐",
-        "role": "后端开发者"
-      },
-      {
-        "content": "管理后台已经有了用户管理和工单系统，对小团队来说已经足够用了。部署到自有服务器也很简单，文档写得很清楚。",
-        "author": "赵一鸣",
-        "role": "创业者"
+        "content": "修复老照片效果真的很惊艳，比手机自带的修复强太多了，已经推荐给身边所有朋友。",
+        "author": "张老师",
+        "role": "摄影师"
       }
     ]
   },
   "FAQ": {
     "label": "常见问题",
     "title": "你可能想了解的",
-    "subtitle": "关于 NextDevTpl 模板的常见问题与解答。",
+    "subtitle": "关于 图修复工具的常见问题与解答。",
     "items": [
       {
-        "question": "NextDevTpl 是什么？",
-        "answer": "NextDevTpl 是一个基于 Next.js 16、React 19、TypeScript 的生产就绪 SaaS 模板。内置认证（Better Auth）、支付（Creem）、积分系统、异步任务处理（Inngest）、国际化、管理后台等完整功能，帮助开发者快速启动 SaaS 项目。"
+        "question": "支持哪些图片格式？",
+        "answer": "支持 PNG、JPG、JPEG、WEBP、BMP 等常见格式，最大 10MB。"
       },
       {
-        "question": "需要哪些技术基础？",
-        "answer": "你需要熟悉 React、TypeScript 和 Next.js 的基础知识。模板使用 Tailwind CSS 做样式，Drizzle ORM 做数据库操作，了解这些技术栈会帮助你更快上手。"
+        "question": "处理一张图片需要多久？",
+        "answer": "大多数工具 5-15 秒完成，复杂操作 30-60 秒。"
       },
       {
-        "question": "可以部署到哪些平台？",
-        "answer": "模板可以部署到 Vercel（推荐）、自有服务器或任何支持 Node.js 的平台。数据库推荐使用 Neon PostgreSQL（Serverless），文件存储使用 Cloudflare R2。"
+        "question": "免费可以使用吗？",
+        "answer": "可以！注册即送免费积分，可以体验所有工具。"
       },
       {
-        "question": "积分系统是怎样的？",
-        "answer": "模板内置基于双重记账法的积分系统，支持积分发放、消耗、FIFO 批次过期、余额查询等完整功能。注册用户会获得免费积分，你可以根据业务需求自定义积分规则和定价方案。"
+        "question": "处理后的图片可以商用吗？",
+        "answer": "可以！所有处理结果归你所有，可用于任何商业用途。"
       },
       {
-        "question": "如何定制支付方案？",
-        "answer": "模板集成 Creem 支付，支持订阅和一次性购买。你可以在配置文件中自定义套餐名称、价格、积分额度和功能权限。Webhook 处理和订阅生命周期管理已经内置。"
+        "question": "数据安全吗？",
+        "answer": "图片处理完成后自动删除，不会保存或分享你的图片。"
       },
       {
-        "question": "支持哪些认证方式？",
-        "answer": "模板集成 Better Auth，支持邮箱密码注册登录、Google OAuth 和 GitHub OAuth。你可以轻松扩展其他 OAuth 提供商。会话管理、密码重置、邮箱验证等功能开箱即用。"
+        "question": "支持批量处理吗？",
+        "answer": "目前支持单张处理，批量功能开发中，敬请期待。"
       }
     ]
   },
@@ -240,11 +256,11 @@
     }
   },
   "CTA": {
-    "badge": "免费开始，无需信用卡",
-    "title": "准备好启动你的 SaaS 了吗？",
-    "subtitle": "注册即可获得免费积分，立即体验完整功能。用生产就绪的模板快速构建你的下一个产品。",
-    "getStarted": "免费注册",
-    "seeDemo": "查看演示"
+    "badge": "开始使用，无需信用卡",
+    "title": "准备好让照片焕然一新了吗？",
+    "subtitle": "注册即送积分，立即体验全部 6 款 图修复工具。",
+    "getStarted": "立即注册",
+    "seeDemo": "上传图片"
   },
   "DashboardPages": {
     "dashboard": {
@@ -330,8 +346,8 @@
     "saveSettings": "保存设置"
   },
   "Pricing": {
-    "title": "简单透明的定价",
-    "subtitle": "按积分付费，<strong>永久有效</strong>，没用完也不浪费。年付立省 40%。",
+    "title": "简单透明的积分定价",
+    "subtitle": "按需购买积分，永久有效，没用完也不浪费。",
     "creditsUpfront": "一次性到账",
     "creditsPerYear": "积分 / 年",
     "monthly": "月付",
@@ -425,7 +441,7 @@
   "Header": {
     "dashboard": "控制台",
     "login": "登录",
-    "getStarted": "免费开始",
+    "getStarted": "开始使用",
     "docs": "文档"
   },
   "Navigation": {
@@ -685,7 +701,7 @@
     }
   },
   "Footer": {
-    "description": "生产就绪的 Next.js SaaS 模板，内置认证、支付、积分、国际化等功能。",
+    "description": "6 款专业 图修复工具，覆盖老照片修复、画质增强、背景处理等全场景。",
     "product": "产品",
     "legal": "法律",
     "copyright": "© {year} {name}。保留所有权利。",

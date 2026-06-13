@@ -11,6 +11,7 @@ export {
   // Marketing 配置
   mainNav,
   marketingConfig,
+  moreNavItems,
   type NavGroup,
   // 类型
   type NavItem,

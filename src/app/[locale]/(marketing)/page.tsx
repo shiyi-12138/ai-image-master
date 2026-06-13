@@ -3,6 +3,7 @@ import { SiteJsonLd, SoftwareAppJsonLd } from "@/components/seo/json-ld";
 import { siteConfig } from "@/config";
 import {
   CTASection,
+  DemoSection,
   FAQSection,
   FeatureGrid,
   HeroSection,
@@ -11,6 +12,7 @@ import {
   Testimonials,
   UseCasesSection,
 } from "@/features/marketing/components";
+import { FadeInSection } from "@/components/fade-in-section";
 
 /**
  * 生成首页 Metadata
@@ -24,24 +26,19 @@ export async function generateMetadata({
   const isZh = locale === "zh";
 
   const title = isZh
-    ? "NextDevTpl - 生产就绪的 Next.js SaaS 模板"
-    : "NextDevTpl - Production-ready Next.js SaaS Template";
-
+    ? "图修复 — AI 老照片修复·增强·超分"
+    : "TuFix — AI Photo Restoration & Enhancement";
   const description = isZh
-    ? "生产就绪的 Next.js SaaS 模板，内置认证、支付、积分系统、后台任务、国际化与管理后台。克隆、定制、即可上线。"
-    : "Production-ready Next.js SaaS template with authentication, payments, a credits system, background jobs, i18n, and an admin panel. Clone, customize, and ship.";
+    ? "图修复 — 老照片修复、人像增强、超分放大、黑白上色、智能抠图，6款专业AI工具，上传即用。"
+    : "TuFix — Old photo restoration, face enhancement, super resolution, colorization, background removal.";
 
   return {
     title,
     description,
     keywords: [
-      "Next.js SaaS template",
-      "SaaS boilerplate",
-      "Next.js starter kit",
-      "Better Auth",
-      "Drizzle ORM",
-      "TypeScript SaaS",
-      ...(isZh ? ["Next.js SaaS 模板", "SaaS 脚手架", "SaaS 样板"] : []),
+      "老照片修复", "人像增强", "图片超分", "黑白上色",
+      "智能抠图", "物体消除", "AI图片处理", "照片修复工具",
+      ...(isZh ? [] : ["photo restoration", "image enhancement", "AI photo tools"]),
     ],
     openGraph: {
       title,
@@ -82,13 +79,14 @@ export default async function HomePage({
 
       {/* Page Sections */}
       <HeroSection />
-      <FeatureGrid />
-      <HowItWorks />
-      <UseCasesSection />
-      <Testimonials />
-      <PricingSection />
-      <FAQSection />
-      <CTASection />
+      <DemoSection />
+      <FadeInSection><FeatureGrid /></FadeInSection>
+      <FadeInSection><HowItWorks /></FadeInSection>
+      <FadeInSection><UseCasesSection /></FadeInSection>
+      <FadeInSection><Testimonials /></FadeInSection>
+      <FadeInSection><PricingSection /></FadeInSection>
+      <FadeInSection><FAQSection /></FadeInSection>
+      <FadeInSection><CTASection /></FadeInSection>
     </>
   );
 }

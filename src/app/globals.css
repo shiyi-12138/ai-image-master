@@ -55,29 +55,29 @@
     Menlo, monospace;
 
   /* Linear-style: smaller radius, more restrained */
-  --radius: 0.375rem;
+  --radius: 0.5rem;
 
   /* Light Mode - Linear Blue theme */
   --background: oklch(0.995 0 0);
-  --foreground: oklch(0.15 0 0);
+  --foreground: oklch(0.21 0 0);
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.15 0 0);
+  --card-foreground: oklch(0.21 0 0);
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.15 0 0);
+  --popover-foreground: oklch(0.21 0 0);
 
   /* Primary - Linear Blue */
-  --primary: oklch(0.55 0.2 250);
+  --primary: oklch(0.63 0.24 18);
   --primary-foreground: oklch(1 0 0);
 
   --secondary: oklch(0.97 0.005 250);
-  --secondary-foreground: oklch(0.15 0 0);
+  --secondary-foreground: oklch(0.21 0 0);
 
   /* Muted - subtle blue-tinted gray */
   --muted: oklch(0.97 0.005 250);
   --muted-foreground: oklch(0.45 0 0);
 
   --accent: oklch(0.97 0.005 250);
-  --accent-foreground: oklch(0.15 0 0);
+  --accent-foreground: oklch(0.21 0 0);
 
   /* Semantic colors */
   --destructive: oklch(0.6 0.2 25);
@@ -87,7 +87,7 @@
   /* Borders - very subtle */
   --border: oklch(0.92 0.005 250);
   --input: oklch(0.92 0.005 250);
-  --ring: oklch(0.55 0.2 250);
+  --ring: oklch(0.63 0.24 18);
 
   /* Charts */
   --chart-1: oklch(0.55 0.2 250);
